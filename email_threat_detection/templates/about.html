@@ -1,0 +1,478 @@
+{% extends "base.html" %}
+
+{% block title %}About - Email Security AI{% endblock %}
+
+{% block content %}
+<section class="bg-gradient-to-br from-indigo-50 via-white to-purple-50 py-20">
+    <div class="container mx-auto px-6">
+        <div class="text-center max-w-3xl mx-auto">
+            <div class="inline-block px-4 py-2 bg-purple-100 rounded-full mb-6">
+                <span class="text-purple-600 font-semibold text-sm">📖 About the Project</span>
+            </div>
+            <h1 class="text-4xl md:text-5xl font-extrabold text-gray-900 mb-6">
+                About Us
+            </h1>
+            <p class="text-xl text-gray-600">
+                Mission, goals, and the team behind this project
+            </p>
+        </div>
+    </div>
+</section>
+
+<section class="py-16 bg-white">
+    <div class="container mx-auto px-6">
+        <div class="max-w-4xl mx-auto text-center">
+            <div class="bg-gradient-to-br from-indigo-50 to-purple-50 rounded-3xl p-12 shadow-xl">
+                <div class="text-5xl mb-6">🎯</div>
+                <h2 class="text-3xl font-bold text-gray-900 mb-6">Our Mission</h2>
+                <p class="text-xl text-gray-700 leading-relaxed mb-6">
+                    Developing an intelligent email security system using machine learning to detect spam and phishing attacks with high accuracy, protecting users from cyber threats.
+                </p>
+                <div class="inline-block px-6 py-3 bg-gradient-to-r from-indigo-600 to-purple-600 text-white font-bold rounded-full">
+                    "Making email safer, one prediction at a time"
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="py-16 bg-gray-50">
+    <div class="container mx-auto px-6">
+        <div class="max-w-5xl mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">The Challenge</h2>
+                <p class="text-gray-600">Why we built this system</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-white rounded-2xl p-6 shadow-lg hover:shadow-xl transition text-center">
+                    <div class="text-4xl mb-4">📧</div>
+                    <div class="text-3xl font-bold text-red-600 mb-2">3.4B</div>
+                    <div class="text-sm text-gray-600">Phishing emails sent daily worldwide</div>
+                </div>
+
+                <div class="bg-white rounded-2xl p-6 shadow-lg hover:shadow-xl transition text-center">
+                    <div class="text-4xl mb-4">💰</div>
+                    <div class="text-3xl font-bold text-red-600 mb-2">$4.9B</div>
+                    <div class="text-sm text-gray-600">Lost to email scams in 2023</div>
+                </div>
+
+                <div class="bg-white rounded-2xl p-6 shadow-lg hover:shadow-xl transition text-center">
+                    <div class="text-4xl mb-4">❌</div>
+                    <div class="text-3xl font-bold text-red-600 mb-2">20-30%</div>
+                    <div class="text-sm text-gray-600">False positive rate in traditional filters</div>
+                </div>
+
+                <div class="bg-white rounded-2xl p-6 shadow-lg hover:shadow-xl transition text-center">
+                    <div class="text-4xl mb-4">🎣</div>
+                    <div class="text-3xl font-bold text-red-600 mb-2">96%</div>
+                    <div class="text-sm text-gray-600">Of phishing attacks arrive via email</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="py-16 bg-white">
+    <div class="container mx-auto px-6">
+        <div class="max-w-5xl mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Our Solution</h2>
+                <p class="text-gray-600">How we're solving the email security problem</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-6">
+                <div class="bg-gradient-to-br from-indigo-50 to-indigo-100 rounded-2xl p-8 hover:shadow-xl transition">
+                    <div class="flex items-start space-x-4">
+                        <div class="text-4xl">🎯</div>
+                        <div>
+                            <h3 class="text-xl font-bold text-gray-900 mb-2">Multi-class Classification</h3>
+                            <p class="text-gray-700">Simultaneously detect Ham, Spam, and Phishing in a single model</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-gradient-to-br from-green-50 to-green-100 rounded-2xl p-8 hover:shadow-xl transition">
+                    <div class="flex items-start space-x-4">
+                        <div class="text-4xl">✅</div>
+                        <div>
+                            <h3 class="text-xl font-bold text-gray-900 mb-2">High Accuracy (90.91%)</h3>
+                            <p class="text-gray-700">Logistic Regression outperforms traditional spam filters</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-gradient-to-br from-purple-50 to-purple-100 rounded-2xl p-8 hover:shadow-xl transition">
+                    <div class="flex items-start space-x-4">
+                        <div class="text-4xl">⚡</div>
+                        <div>
+                            <h3 class="text-xl font-bold text-gray-900 mb-2">Real-time Detection</h3>
+                            <p class="text-gray-700">Instant results in under 1 second for user safety</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-gradient-to-br from-orange-50 to-orange-100 rounded-2xl p-8 hover:shadow-xl transition">
+                    <div class="flex items-start space-x-4">
+                        <div class="text-4xl">🔍</div>
+                        <div>
+                            <h3 class="text-xl font-bold text-gray-900 mb-2">Explainable AI</h3>
+                            <p class="text-gray-700">Feature importance and confidence scores for transparency</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="py-16 bg-gray-50">
+    <div class="container mx-auto px-6">
+        <div class="max-w-4xl mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Project Objectives</h2>
+                <p class="text-gray-600">Our key goals and achievements</p>
+            </div>
+
+            <div class="space-y-4">
+                <div class="bg-white rounded-2xl p-6 shadow-lg hover:shadow-xl transition flex items-start space-x-4">
+                    <div class="flex-shrink-0 w-10 h-10 bg-indigo-600 rounded-full flex items-center justify-center text-white font-bold">
+                        1
+                    </div>
+                    <div>
+                        <h3 class="text-lg font-bold text-gray-900 mb-1">Develop High-Accuracy Detection System</h3>
+                        <p class="text-gray-600">Achieve over 90% accuracy in multi-label email classification</p>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl p-6 shadow-lg hover:shadow-xl transition flex items-start space-x-4">
+                    <div class="flex-shrink-0 w-10 h-10 bg-purple-600 rounded-full flex items-center justify-center text-white font-bold">
+                        2
+                    </div>
+                    <div>
+                        <h3 class="text-lg font-bold text-gray-900 mb-1">Compare Multiple ML Algorithms</h3>
+                        <p class="text-gray-600">Evaluate 4+ models to find the optimal solution for production</p>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl p-6 shadow-lg hover:shadow-xl transition flex items-start space-x-4">
+                    <div class="flex-shrink-0 w-10 h-10 bg-pink-600 rounded-full flex items-center justify-center text-white font-bold">
+                        3
+                    </div>
+                    <div>
+                        <h3 class="text-lg font-bold text-gray-900 mb-1">Create User-Friendly Interface</h3>
+                        <p class="text-gray-600">Build intuitive web application for real-time email analysis</p>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl p-6 shadow-lg hover:shadow-xl transition flex items-start space-x-4">
+                    <div class="flex-shrink-0 w-10 h-10 bg-orange-600 rounded-full flex items-center justify-center text-white font-bold">
+                        4
+                    </div>
+                    <div>
+                        <h3 class="text-lg font-bold text-gray-900 mb-1">Provide Explainable Predictions</h3>
+                        <p class="text-gray-600">Show confidence scores and important features for transparency</p>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl p-6 shadow-lg hover:shadow-xl transition flex items-start space-x-4">
+                    <div class="flex-shrink-0 w-10 h-10 bg-green-600 rounded-full flex items-center justify-center text-white font-bold">
+                        5
+                    </div>
+                    <div>
+                        <h3 class="text-lg font-bold text-gray-900 mb-1">Enable Scalable Deployment</h3>
+                        <p class="text-gray-600">Design system architecture ready for production use</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="py-16 bg-white">
+    <div class="container mx-auto px-6">
+        <div class="max-w-5xl mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Who Benefits?</h2>
+                <p class="text-gray-600">Target audience and use cases</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-6">
+                <div class="bg-gradient-to-br from-blue-50 to-blue-100 rounded-2xl p-8 hover:shadow-xl transition">
+                    <div class="text-4xl mb-4">🏠</div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Individuals</h3>
+                    <ul class="space-y-2 text-gray-700">
+                        <li>• Protect personal inboxes from threats</li>
+                        <li>• Reduce clutter and save time</li>
+                        <li>• Avoid phishing scams and fraud</li>
+                    </ul>
+                </div>
+
+                <div class="bg-gradient-to-br from-purple-50 to-purple-100 rounded-2xl p-8 hover:shadow-xl transition">
+                    <div class="text-4xl mb-4">🏢</div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Small Businesses</h3>
+                    <ul class="space-y-2 text-gray-700">
+                        <li>• Affordable security solution</li>
+                        <li>• Prevent employee phishing attacks</li>
+                        <li>• Protect sensitive business data</li>
+                    </ul>
+                </div>
+
+                <div class="bg-gradient-to-br from-green-50 to-green-100 rounded-2xl p-8 hover:shadow-xl transition">
+                    <div class="text-4xl mb-4">🎓</div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Educational Institutions</h3>
+                    <ul class="space-y-2 text-gray-700">
+                        <li>• Protect student/staff accounts</li>
+                        <li>• Research and learning tool</li>
+                        <li>• Cybersecurity awareness training</li>
+                    </ul>
+                </div>
+
+                <div class="bg-gradient-to-br from-orange-50 to-orange-100 rounded-2xl p-8 hover:shadow-xl transition">
+                    <div class="text-4xl mb-4">👨‍💻</div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Developers</h3>
+                    <ul class="space-y-2 text-gray-700">
+                        <li>• Integrate API into email clients</li>
+                        <li>• Build custom security solutions</li>
+                        <li>• Learn ML implementation</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="py-16 bg-gray-50">
+    <div class="container mx-auto px-6">
+        <div class="max-w-5xl mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Meet Our Team</h2>
+                <p class="text-gray-600">Students behind this graduation project</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white rounded-2xl shadow-xl overflow-hidden hover:shadow-2xl transition-all transform hover:-translate-y-2">
+                    <div class="bg-gradient-to-br from-indigo-500 to-purple-500 h-32"></div>
+                    <div class="relative px-6 pb-6">
+                        <div class="absolute -top-16 left-1/2 transform -translate-x-1/2">
+                            <img src="{{ url_for('static', filename='student1.jpg') }}" 
+                                 alt="Team Member 1" 
+                                 class="w-32 h-32 rounded-full border-4 border-white shadow-lg object-cover">
+                        </div>
+                        <div class="pt-20 text-center">
+                            <h3 class="text-xl font-bold text-gray-900 mb-1">Mirzhakup Madi</h3>
+                            <p class="text-indigo-600 font-semibold mb-3">Lead Developer</p>
+                            <p class="text-sm text-gray-600 mb-4">ML Engineer & Data Scientist</p>
+                            <div class="flex justify-center space-x-4">
+                                <a href="#" class="text-gray-400 hover:text-indigo-600 transition">
+                                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                        <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+                                    </svg>
+                                </a>
+                                <a href="#" class="text-gray-400 hover:text-indigo-600 transition">
+                                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                        <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl shadow-xl overflow-hidden hover:shadow-2xl transition-all transform hover:-translate-y-2">
+                    <div class="bg-gradient-to-br from-green-500 to-teal-500 h-32"></div>
+                    <div class="relative px-6 pb-6">
+                        <div class="absolute -top-16 left-1/2 transform -translate-x-1/2">
+                            <img src="{{ url_for('static', filename='student2.jpg') }}" 
+                                 alt="Team Member 2" 
+                                 class="w-32 h-32 rounded-full border-4 border-white shadow-lg object-cover">
+                        </div>
+                        <div class="pt-20 text-center">
+                            <h3 class="text-xl font-bold text-gray-900 mb-1">Kanatkyzy Altynai</h3>
+                            <p class="text-green-600 font-semibold mb-3">ML Engineer</p>
+                            <p class="text-sm text-gray-600 mb-4">Model Development & Testing</p>
+                            <div class="flex justify-center space-x-4">
+                                <a href="#" class="text-gray-400 hover:text-green-600 transition">
+                                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                        <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+                                    </svg>
+                                </a>
+                                <a href="#" class="text-gray-400 hover:text-green-600 transition">
+                                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                        <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl shadow-xl overflow-hidden hover:shadow-2xl transition-all transform hover:-translate-y-2">
+                    <div class="bg-gradient-to-br from-orange-500 to-pink-500 h-32"></div>
+                    <div class="relative px-6 pb-6">
+                        <div class="absolute -top-16 left-1/2 transform -translate-x-1/2">
+                            <img src="{{ url_for('static', filename='student3.jpg') }}" 
+                                 alt="Team Member 3" 
+                                 class="w-32 h-32 rounded-full border-4 border-white shadow-lg object-cover">
+                        </div>
+                        <div class="pt-20 text-center">
+                            <h3 class="text-xl font-bold text-gray-900 mb-1">Kopzhanov Abylaikhan</h3>
+                            <p class="text-orange-600 font-semibold mb-3">Web Developer</p>
+                            <p class="text-sm text-gray-600 mb-4">Frontend & UI/UX Design</p>
+                            <div class="flex justify-center space-x-4">
+                                <a href="#" class="text-gray-400 hover:text-orange-600 transition">
+                                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                        <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+                                    </svg>
+                                </a>
+                                <a href="#" class="text-gray-400 hover:text-orange-600 transition">
+                                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                        <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-12 bg-white rounded-2xl shadow-xl p-8">
+                <h3 class="text-2xl font-bold text-gray-900 mb-6 text-center">Team Contributions</h3>
+                <div class="grid md:grid-cols-3 gap-6">
+                    <div>
+                        <h4 class="font-bold text-indigo-600 mb-3">Data & ML</h4>
+                        <ul class="space-y-2 text-sm text-gray-700">
+                            <li>• Data collection & preprocessing</li>
+                            <li>• Model development & training</li>
+                            <li>• Performance evaluation</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-green-600 mb-3">Analysis & Research</h4>
+                        <ul class="space-y-2 text-sm text-gray-700">
+                            <li>• EDA & visualization</li>
+                            <li>• Feature engineering</li>
+                            <li>• Documentation</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-orange-600 mb-3">Development</h4>
+                        <ul class="space-y-2 text-sm text-gray-700">
+                            <li>• Web development (Flask)</li>
+                            <li>• UI/UX design</li>
+                            <li>• Deployment</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="py-16 bg-white">
+    <div class="container mx-auto px-6">
+        <div class="max-w-3xl mx-auto bg-gradient-to-br from-indigo-50 to-purple-50 rounded-2xl p-8 shadow-xl">
+            <h2 class="text-2xl font-bold text-gray-900 mb-6 text-center">🎓 Academic Information</h2>
+            <div class="space-y-4">
+                <div class="flex justify-between items-center">
+                    <span class="text-gray-600 font-semibold">Institution:</span>
+                    <span class="text-gray-900 font-bold">IITU University</span>
+                </div>
+                <div class="flex justify-between items-center">
+                    <span class="text-gray-600 font-semibold">Department:</span>
+                    <span class="text-gray-900 font-bold">Information Security</span>
+                </div>
+                <div class="flex justify-between items-center">
+                    <span class="text-gray-600 font-semibold">Project Type:</span>
+                    <span class="text-gray-900 font-bold">Email Spam  and Phishing Detection</span>
+                </div>
+                <div class="flex justify-between items-center">
+                    <span class="text-gray-600 font-semibold">Supervisor:</span>
+                    <span class="text-gray-900 font-bold">Kapyshef Galym</span>
+                </div>
+                <div class="flex justify-between items-center">
+                    <span class="text-gray-600 font-semibold">Academic Year:</span>
+                    <span class="text-gray-900 font-bold">2025-2026</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="py-16 bg-white">
+    <div class="container mx-auto px-6">
+        <div class="max-w-4xl mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">🙏 Acknowledgments</h2>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-6">
+                <div class="bg-gradient-to-br from-blue-50 to-blue-100 rounded-2xl p-6">
+                    <h3 class="font-bold text-gray-900 mb-3">📊 Data Sources</h3>
+                    <ul class="space-y-2 text-sm text-gray-700">
+                        <li>• Spam Email Dataset (Kaggle)</li>
+                        <li>• Phishing Email Dataset (UCI ML Repository)</li>
+                        <li>• Enron Email Corpus</li>
+                    </ul>
+                </div>
+
+                <div class="bg-gradient-to-br from-purple-50 to-purple-100 rounded-2xl p-6">
+                    <h3 class="font-bold text-gray-900 mb-3">💻 Libraries & Frameworks</h3>
+                    <ul class="space-y-2 text-sm text-gray-700">
+                        <li>• Scikit-learn (ML algorithms)</li>
+                        <li>• Flask (Web framework)</li>
+                        <li>• Chart.js (Visualizations)</li>
+                        <li>• Tailwind CSS (Styling)</li>
+                    </ul>
+                </div>
+
+                <div class="bg-gradient-to-br from-green-50 to-green-100 rounded-2xl p-6">
+                    <h3 class="font-bold text-gray-900 mb-3">🎓 Special Thanks</h3>
+                    <ul class="space-y-2 text-sm text-gray-700">
+                        <li>• [Supervisor] for guidance</li>
+                        <li>• [University] for resources</li>
+                        <li>• Open-source community</li>
+                    </ul>
+                </div>
+
+                <div class="bg-gradient-to-br from-orange-50 to-orange-100 rounded-2xl p-6">
+                    <h3 class="font-bold text-gray-900 mb-3">🔍 Inspiration</h3>
+                    <ul class="space-y-2 text-sm text-gray-700">
+                        <li>• Email security research papers</li>
+                        <li>• Open-source ML projects</li>
+                        <li>• Cybersecurity best practices</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="py-16 bg-gradient-to-br from-indigo-600 to-purple-600 text-white">
+    <div class="container mx-auto px-6">
+        <div class="max-w-3xl mx-auto text-center">
+            <h2 class="text-3xl font-bold mb-4">📬 Get In Touch</h2>
+            <p class="text-lg mb-8 opacity-90">Have questions or want to contribute?</p>
+            
+            <div class="flex flex-wrap justify-center gap-4 mb-8">
+                <a href="mailto:contact@emailsecurity.ai" 
+                   class="px-6 py-3 bg-white text-indigo-600 font-bold rounded-xl hover:shadow-2xl transition">
+                    📧 Email Us
+                </a>
+                <a href="https://github.com" target="_blank"
+                   class="px-6 py-3 bg-white text-indigo-600 font-bold rounded-xl hover:shadow-2xl transition">
+                    🐛 Report Issue
+                </a>
+                <a href="https://github.com" target="_blank"
+                   class="px-6 py-3 bg-white text-indigo-600 font-bold rounded-xl hover:shadow-2xl transition">
+                    ⭐ GitHub
+                </a>
+            </div>
+
+            <p class="text-sm opacity-75">
+                This is an open-source project. Contributions are welcome!
+            </p>
+        </div>
+    </div>
+</section>
+{% endblock %}

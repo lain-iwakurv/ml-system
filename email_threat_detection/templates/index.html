@@ -1,0 +1,455 @@
+{% extends "base.html" %}
+
+{% block title %}Email Detection - AI Security System{% endblock %}
+
+{% block content %}
+<section class="relative min-h-screen bg-gradient-to-br from-indigo-50 via-white to-purple-50 overflow-hidden">
+    <div class="absolute inset-0 overflow-hidden">
+        <div class="absolute -top-40 -right-40 w-80 h-80 bg-purple-300 rounded-full mix-blend-multiply filter blur-xl opacity-70 animate-blob"></div>
+        <div class="absolute -bottom-40 -left-40 w-80 h-80 bg-indigo-300 rounded-full mix-blend-multiply filter blur-xl opacity-70 animate-blob animation-delay-2000"></div>
+        <div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-80 h-80 bg-pink-300 rounded-full mix-blend-multiply filter blur-xl opacity-70 animate-blob animation-delay-4000"></div>
+    </div>
+
+    <div class="relative container mx-auto px-6 pt-32 pb-20">
+        <div class="text-center max-w-4xl mx-auto">
+            <div class="inline-flex items-center px-4 py-2 bg-white/80 backdrop-blur-sm rounded-full shadow-md mb-8 animate-fade-in-down">
+                <span class="w-2 h-2 bg-green-500 rounded-full mr-2 animate-pulse"></span>
+                <span class="text-sm font-medium text-gray-700">AI-Powered Detection Active</span>
+            </div>
+
+            <h1 class="text-5xl md:text-6xl font-extrabold text-gray-900 mb-6 animate-fade-in-up">
+                🛡️ <span class="bg-clip-text text-transparent bg-gradient-to-r from-indigo-600 to-purple-600">
+                    Email Security
+                </span> System
+            </h1>
+            
+            <p class="text-xl md:text-2xl text-gray-600 mb-8 animate-fade-in-up animation-delay-200">
+                Detect <span class="font-semibold text-indigo-600">Spam</span> & 
+                <span class="font-semibold text-red-600">Phishing</span> in Seconds
+            </p>
+
+            <div class="flex flex-wrap justify-center gap-8 mb-12 animate-fade-in-up animation-delay-400">
+                <div class="text-center">
+                    <div class="text-3xl font-bold text-indigo-600">276K+</div>
+                    <div class="text-sm text-gray-500">Emails Analyzed</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-3xl font-bold text-green-600">90.91%</div>
+                    <div class="text-sm text-gray-500">Accuracy</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-3xl font-bold text-purple-600">3</div>
+                    <div class="text-sm text-gray-500">Categories</div>
+                </div>
+            </div>
+
+            <div class="animate-bounce">
+                <a href="#detect" class="inline-flex items-center text-indigo-600 hover:text-indigo-700 transition">
+                    <span class="mr-2">Start Detection</span>
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="py-16 bg-white">
+    <div class="container mx-auto px-6">
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="text-center p-8 rounded-2xl bg-gradient-to-br from-indigo-50 to-indigo-100 hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
+                <div class="w-16 h-16 bg-indigo-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                    </svg>
+                </div>
+                <h3 class="text-xl font-bold text-gray-900 mb-2">Real-time Detection</h3>
+                <p class="text-gray-600">Instant analysis in under 1 second</p>
+            </div>
+
+            <div class="text-center p-8 rounded-2xl bg-gradient-to-br from-green-50 to-green-100 hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
+                <div class="w-16 h-16 bg-green-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                    </svg>
+                </div>
+                <h3 class="text-xl font-bold text-gray-900 mb-2">High Accuracy</h3>
+                <p class="text-gray-600">90.91% accurate predictions</p>
+            </div>
+
+            <div class="text-center p-8 rounded-2xl bg-gradient-to-br from-purple-50 to-purple-100 hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
+                <div class="w-16 h-16 bg-purple-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path>
+                    </svg>
+                </div>
+                <h3 class="text-xl font-bold text-gray-900 mb-2">Multi-class</h3>
+                <p class="text-gray-600">Ham, Spam & Phishing detection</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="detect" class="py-20 bg-gradient-to-br from-gray-50 to-gray-100">
+    <div class="container mx-auto px-6">
+        <div class="max-w-5xl mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">
+                    🔍 Email Detection
+                </h2>
+                <p class="text-lg text-gray-600">
+                    Paste your email below and let AI analyze it for threats
+                </p>
+            </div>
+
+            <div class="bg-white rounded-3xl shadow-2xl overflow-hidden">
+                <form id="detectionForm" class="p-8">
+                    <div class="mb-6 p-4 bg-gradient-to-r from-indigo-50 to-purple-50 rounded-xl border border-indigo-100">
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center space-x-3">
+                                <div class="w-10 h-10 bg-indigo-600 rounded-full flex items-center justify-center">
+                                    <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <div class="font-semibold text-gray-900">Logistic Regression</div>
+                                    <div class="text-sm text-gray-600">Recommended Model</div>
+                                </div>
+                            </div>
+                            <div class="text-right">
+                                <div class="text-2xl font-bold text-indigo-600">90.91%</div>
+                                <div class="text-xs text-gray-500">Accuracy</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mb-6">
+                        <label for="emailText" class="block text-sm font-semibold text-gray-700 mb-2">
+                            Email Content
+                        </label>
+                        <textarea 
+                            id="emailText" 
+                            name="emailText"
+                            rows="10" 
+                            class="w-full px-4 py-3 border-2 border-gray-200 rounded-xl focus:border-indigo-500 focus:ring focus:ring-indigo-200 transition-all resize-none"
+                            placeholder="Paste your email content here...&#10;&#10;Example:&#10;Subject: Important Security Update&#10;From: security@company.com&#10;&#10;Dear user, we detected unusual activity..."
+                            required
+                        ></textarea>
+                    </div>
+
+                    <div class="mb-6">
+                        <label class="block text-sm font-semibold text-gray-700 mb-3">
+                            Quick Test (Click to load sample)
+                        </label>
+                        <div class="grid md:grid-cols-3 gap-3">
+                            <button type="button" onclick="loadSample('ham')" class="px-4 py-3 bg-green-50 hover:bg-green-100 text-green-700 rounded-xl border-2 border-green-200 transition-all font-medium">
+                                ✅ Sample Ham Email
+                            </button>
+                            <button type="button" onclick="loadSample('spam')" class="px-4 py-3 bg-orange-50 hover:bg-orange-100 text-orange-700 rounded-xl border-2 border-orange-200 transition-all font-medium">
+                                ⚠️ Sample Spam Email
+                            </button>
+                            <button type="button" onclick="loadSample('phishing')" class="px-4 py-3 bg-red-50 hover:bg-red-100 text-red-700 rounded-xl border-2 border-red-200 transition-all font-medium">
+                                ❌ Sample Phishing Email
+                            </button>
+                        </div>
+                    </div>
+
+                    <button 
+                        type="submit" 
+                        class="w-full py-4 bg-gradient-to-r from-indigo-600 to-purple-600 hover:from-indigo-700 hover:to-purple-700 text-white font-bold rounded-xl shadow-lg hover:shadow-xl transition-all transform hover:scale-105"
+                    >
+                        <span id="analyzeText">🔍 Analyze Email</span>
+                        <span id="loadingText" class="hidden">
+                            <svg class="inline w-5 h-5 mr-2 text-white animate-spin" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                                <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+                                <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+                            </svg>
+                            Analyzing...
+                        </span>
+                    </button>
+                </form>
+
+                <div id="resultsSection" class="hidden border-t-2 border-gray-100 p-8 bg-gradient-to-br from-gray-50 to-white">
+                </div>
+            </div>
+
+            <div class="mt-12 grid md:grid-cols-4 gap-6">
+                <div class="text-center">
+                    <div class="w-12 h-12 bg-indigo-100 rounded-full flex items-center justify-center mx-auto mb-3">
+                        <span class="text-xl font-bold text-indigo-600">1</span>
+                    </div>
+                    <h4 class="font-semibold text-gray-900 mb-1">Paste Email</h4>
+                    <p class="text-sm text-gray-600">Copy suspicious email content</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-12 h-12 bg-indigo-100 rounded-full flex items-center justify-center mx-auto mb-3">
+                        <span class="text-xl font-bold text-indigo-600">2</span>
+                    </div>
+                    <h4 class="font-semibold text-gray-900 mb-1">Click Analyze</h4>
+                    <p class="text-sm text-gray-600">Let AI process the content</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-12 h-12 bg-indigo-100 rounded-full flex items-center justify-center mx-auto mb-3">
+                        <span class="text-xl font-bold text-indigo-600">3</span>
+                    </div>
+                    <h4 class="font-semibold text-gray-900 mb-1">Get Results</h4>
+                    <p class="text-sm text-gray-600">View detailed predictions</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-12 h-12 bg-indigo-100 rounded-full flex items-center justify-center mx-auto mb-3">
+                        <span class="text-xl font-bold text-indigo-600">4</span>
+                    </div>
+                    <h4 class="font-semibold text-gray-900 mb-1">Stay Safe</h4>
+                    <p class="text-sm text-gray-600">Make informed decisions</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}
+
+{% block scripts %}
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script>
+const samples = {
+    ham: "Hi John,\n\nI hope this email finds you well. I wanted to follow up on our meeting yesterday regarding the Q3 project timeline.\n\nCould we schedule a quick call tomorrow at 3pm to discuss the next steps?\n\nBest regards,\nSarah",
+    
+    spam: "CONGRATULATIONS!!! You have WON $1,000,000 in our EXCLUSIVE lottery!\n\nClick here NOW to claim your prize: http://totally-not-scam.com\n\nThis offer expires in 24 HOURS! ACT FAST!\n\nFREE MONEY WAITING FOR YOU!!!",
+    
+    phishing: "URGENT: Your Bank Account Has Been Suspended\n\nDear Valued Customer,\n\nWe detected suspicious activity on your account. To avoid permanent closure, verify your identity immediately:\n\nhttp://fake-bank-security.com/verify\n\nProvide your:\n- Full Name\n- Account Number\n- SSN\n- Password\n\nFailure to comply within 48 hours will result in account termination.\n\nBank Security Team"
+};
+
+function loadSample(type) {
+    document.getElementById('emailText').value = samples[type];
+    document.getElementById('emailText').scrollIntoView({ behavior: 'smooth', block: 'center' });
+}
+
+document.getElementById('detectionForm').addEventListener('submit', async function(e) {
+    e.preventDefault();
+    
+    const emailText = document.getElementById('emailText').value;
+    const analyzeBtn = e.target.querySelector('button[type="submit"]');
+    const analyzeText = document.getElementById('analyzeText');
+    const loadingText = document.getElementById('loadingText');
+    const resultsSection = document.getElementById('resultsSection');
+    
+    analyzeText.classList.add('hidden');
+    loadingText.classList.remove('hidden');
+    analyzeBtn.disabled = true;
+    resultsSection.classList.add('hidden');
+    
+    try {
+        const response = await fetch('/predict', {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json',
+            },
+            body: JSON.stringify({ email_text: emailText })
+        });
+        
+        const data = await response.json();
+        
+        if (data.error) {
+            throw new Error(data.error);
+        }
+        
+        displayResults(data);
+        
+    } catch (error) {
+        resultsSection.innerHTML = `
+            <div class="bg-red-50 border-2 border-red-200 rounded-xl p-6 text-center">
+                <svg class="w-16 h-16 text-red-500 mx-auto mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                </svg>
+                <h3 class="text-xl font-bold text-red-900 mb-2">Error</h3>
+                <p class="text-red-700">${error.message}</p>
+            </div>
+        `;
+        resultsSection.classList.remove('hidden');
+    } finally {
+        analyzeText.classList.remove('hidden');
+        loadingText.classList.add('hidden');
+        analyzeBtn.disabled = false;
+    }
+});
+
+function displayResults(data) {
+    const resultsSection = document.getElementById('resultsSection');
+    
+    const hamProb = (data.probabilities.Ham * 100).toFixed(2);
+    const spamProb = (data.probabilities.Spam * 100).toFixed(2);
+    const phishingProb = (data.probabilities.Phishing * 100).toFixed(2);
+    
+    let prediction = '';
+    let predictionClass = '';
+    let predictionIcon = '';
+    let verdictMessage = '';
+    let riskLevel = '';
+    
+    if (data.predictions.Ham) {
+        prediction = 'HAM (Safe Email)';
+        predictionClass = 'bg-green-50 border-green-200 text-green-800';
+        predictionIcon = '✅';
+        verdictMessage = 'This email appears to be legitimate. No suspicious patterns detected.';
+        riskLevel = 'Low Risk';
+    } else if (data.predictions.Spam) {
+        prediction = 'SPAM (Unwanted)';
+        predictionClass = 'bg-orange-50 border-orange-200 text-orange-800';
+        predictionIcon = '⚠️';
+        verdictMessage = 'This email is likely spam. Exercise caution with links and attachments.';
+        riskLevel = 'Medium Risk';
+    } else if (data.predictions.Phishing) {
+        prediction = 'PHISHING (Dangerous)';
+        predictionClass = 'bg-red-50 border-red-200 text-red-800';
+        predictionIcon = '❌';
+        verdictMessage = 'This email appears to be a phishing attempt. DO NOT click any links or provide personal information.';
+        riskLevel = 'High Risk';
+    }
+    
+    resultsSection.innerHTML = `
+        <div class="space-y-6">
+            <!-- Verdict Banner -->
+            <div class="${predictionClass} border-2 rounded-2xl p-6">
+                <div class="flex items-center justify-between mb-4">
+                    <div class="flex items-center space-x-3">
+                        <span class="text-4xl">${predictionIcon}</span>
+                        <div>
+                            <h3 class="text-2xl font-bold">${prediction}</h3>
+                            <p class="text-sm opacity-75">${riskLevel}</p>
+                        </div>
+                    </div>
+                    <div class="text-right">
+                        <div class="text-3xl font-bold">${Math.max(hamProb, spamProb, phishingProb)}%</div>
+                        <div class="text-xs opacity-75">Confidence</div>
+                    </div>
+                </div>
+                <p class="text-sm">${verdictMessage}</p>
+            </div>
+            
+            <!-- Probability Bars -->
+            <div>
+                <h4 class="font-semibold text-gray-900 mb-4">Detailed Analysis</h4>
+                
+                <!-- Ham -->
+                <div class="mb-4">
+                    <div class="flex justify-between mb-2">
+                        <span class="text-sm font-medium text-gray-700">✅ HAM (Safe)</span>
+                        <span class="text-sm font-bold text-gray-900">${hamProb}%</span>
+                    </div>
+                    <div class="w-full bg-gray-200 rounded-full h-3 overflow-hidden">
+                        <div class="bg-green-500 h-3 rounded-full transition-all duration-1000" style="width: ${hamProb}%"></div>
+                    </div>
+                </div>
+                
+                <!-- Spam -->
+                <div class="mb-4">
+                    <div class="flex justify-between mb-2">
+                        <span class="text-sm font-medium text-gray-700">⚠️ SPAM (Unwanted)</span>
+                        <span class="text-sm font-bold text-gray-900">${spamProb}%</span>
+                    </div>
+                    <div class="w-full bg-gray-200 rounded-full h-3 overflow-hidden">
+                        <div class="bg-orange-500 h-3 rounded-full transition-all duration-1000" style="width: ${spamProb}%"></div>
+                    </div>
+                </div>
+                
+                <!-- Phishing -->
+                <div class="mb-4">
+                    <div class="flex justify-between mb-2">
+                        <span class="text-sm font-medium text-gray-700">❌ PHISHING (Dangerous)</span>
+                        <span class="text-sm font-bold text-gray-900">${phishingProb}%</span>
+                    </div>
+                    <div class="w-full bg-gray-200 rounded-full h-3 overflow-hidden">
+                        <div class="bg-red-500 h-3 rounded-full transition-all duration-1000" style="width: ${phishingProb}%"></div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Chart -->
+            <div class="bg-white rounded-xl p-6 border-2 border-gray-100">
+                <h4 class="font-semibold text-gray-900 mb-4 text-center">Probability Distribution</h4>
+                <div class="max-w-xs mx-auto">
+                    <canvas id="resultsChart"></canvas>
+                </div>
+            </div>
+            
+            <!-- Model Info -->
+            <div class="bg-gray-50 rounded-xl p-4 border border-gray-200">
+                <div class="flex items-center justify-between text-sm">
+                    <span class="text-gray-600">Model Used:</span>
+                    <span class="font-semibold text-gray-900">Logistic Regression</span>
+                </div>
+                <div class="flex items-center justify-between text-sm mt-2">
+                    <span class="text-gray-600">Model Accuracy:</span>
+                    <span class="font-semibold text-gray-900">90.91%</span>
+                </div>
+                <div class="flex items-center justify-between text-sm mt-2">
+                    <span class="text-gray-600">Processing Time:</span>
+                    <span class="font-semibold text-gray-900">< 1 second</span>
+                </div>
+            </div>
+            
+            <!-- Action Button -->
+            <button onclick="document.getElementById('emailText').value = ''; document.getElementById('resultsSection').classList.add('hidden');" 
+                    class="w-full py-3 bg-gray-100 hover:bg-gray-200 text-gray-700 font-semibold rounded-xl transition-all">
+                🔄 Analyze Another Email
+            </button>
+        </div>
+    `;
+    
+    resultsSection.classList.remove('hidden');
+    resultsSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    
+    // Create donut chart
+    setTimeout(() => {
+        const ctx = document.getElementById('resultsChart');
+        if (ctx) {
+            new Chart(ctx, {
+                type: 'doughnut',
+                data: {
+                    labels: ['Ham', 'Spam', 'Phishing'],
+                    datasets: [{
+                        data: [hamProb, spamProb, phishingProb],
+                        backgroundColor: [
+                            'rgba(34, 197, 94, 0.8)',
+                            'rgba(251, 146, 60, 0.8)',
+                            'rgba(239, 68, 68, 0.8)'
+                        ],
+                        borderColor: [
+                            'rgba(34, 197, 94, 1)',
+                            'rgba(251, 146, 60, 1)',
+                            'rgba(239, 68, 68, 1)'
+                        ],
+                        borderWidth: 2
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: true,
+                    plugins: {
+                        legend: {
+                            position: 'bottom',
+                            labels: {
+                                padding: 15,
+                                font: {
+                                    size: 12,
+                                    weight: 'bold'
+                                }
+                            }
+                        },
+                        tooltip: {
+                            callbacks: {
+                                label: function(context) {
+                                    return context.label + ': ' + context.parsed + '%';
+                                }
+                            }
+                        }
+                    }
+                }
+            });
+        }
+    }, 100);
+}
+</script>
+{% endblock %}

@@ -1,0 +1,455 @@
+{% extends "base.html" %}
+
+{% block title %}How It Works - Email Security AI{% endblock %}
+
+{% block content %}
+<section class="bg-gradient-to-br from-indigo-50 via-white to-purple-50 py-20">
+    <div class="container mx-auto px-6">
+        <div class="text-center max-w-3xl mx-auto">
+            <div class="inline-block px-4 py-2 bg-indigo-100 rounded-full mb-6">
+                <span class="text-indigo-600 font-semibold text-sm">⚙️ System Architecture</span>
+            </div>
+            <h1 class="text-4xl md:text-5xl font-extrabold text-gray-900 mb-6">
+                How It Works
+            </h1>
+            <p class="text-xl text-gray-600">
+                Behind the AI-powered email detection system
+            </p>
+        </div>
+    </div>
+</section>
+
+<section class="py-16 bg-white">
+    <div class="container mx-auto px-6">
+        <div class="text-center mb-12">
+            <h2 class="text-3xl font-bold text-gray-900 mb-4">Detection Pipeline</h2>
+            <p class="text-gray-600">From raw email to prediction in 5 steps</p>
+        </div>
+
+        <div class="max-w-6xl mx-auto">
+            <div class="relative">
+                <div class="hidden md:block absolute top-1/2 left-0 right-0 h-1 bg-gradient-to-r from-indigo-200 via-purple-200 to-pink-200 transform -translate-y-1/2"></div>
+                
+                <div class="grid md:grid-cols-5 gap-8 relative">
+                    <div class="text-center group">
+                        <div class="relative mx-auto w-20 h-20 bg-white border-4 border-indigo-500 rounded-full flex items-center justify-center mb-4 group-hover:scale-110 transition-transform shadow-lg">
+                            <span class="text-3xl">📧</span>
+                        </div>
+                        <h3 class="font-bold text-gray-900 mb-2">Input</h3>
+                        <p class="text-sm text-gray-600">Raw email text</p>
+                        <div class="mt-2 text-xs text-indigo-600 font-semibold">276K emails</div>
+                    </div>
+
+                    <div class="text-center group">
+                        <div class="relative mx-auto w-20 h-20 bg-white border-4 border-purple-500 rounded-full flex items-center justify-center mb-4 group-hover:scale-110 transition-transform shadow-lg">
+                            <span class="text-3xl">🧹</span>
+                        </div>
+                        <h3 class="font-bold text-gray-900 mb-2">Preprocess</h3>
+                        <p class="text-sm text-gray-600">Text cleaning</p>
+                        <div class="mt-2 text-xs text-purple-600 font-semibold">8 operations</div>
+                    </div>
+
+                    <div class="text-center group">
+                        <div class="relative mx-auto w-20 h-20 bg-white border-4 border-pink-500 rounded-full flex items-center justify-center mb-4 group-hover:scale-110 transition-transform shadow-lg">
+                            <span class="text-3xl">🔢</span>
+                        </div>
+                        <h3 class="font-bold text-gray-900 mb-2">Vectorize</h3>
+                        <p class="text-sm text-gray-600">TF-IDF</p>
+                        <div class="mt-2 text-xs text-pink-600 font-semibold">5,000 features</div>
+                    </div>
+
+                    <div class="text-center group">
+                        <div class="relative mx-auto w-20 h-20 bg-white border-4 border-orange-500 rounded-full flex items-center justify-center mb-4 group-hover:scale-110 transition-transform shadow-lg">
+                            <span class="text-3xl">🤖</span>
+                        </div>
+                        <h3 class="font-bold text-gray-900 mb-2">Classify</h3>
+                        <p class="text-sm text-gray-600">ML model</p>
+                        <div class="mt-2 text-xs text-orange-600 font-semibold">90.91% acc</div>
+                    </div>
+
+                    <div class="text-center group">
+                        <div class="relative mx-auto w-20 h-20 bg-white border-4 border-green-500 rounded-full flex items-center justify-center mb-4 group-hover:scale-110 transition-transform shadow-lg">
+                            <span class="text-3xl">📊</span>
+                        </div>
+                        <h3 class="font-bold text-gray-900 mb-2">Predict</h3>
+                        <p class="text-sm text-gray-600">Results</p>
+                        <div class="mt-2 text-xs text-green-600 font-semibold">&lt;1 second</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="py-16 bg-gray-50">
+    <div class="container mx-auto px-6">
+        <div class="max-w-5xl mx-auto">
+            <div class="flex flex-wrap justify-center gap-4 mb-8">
+                <button onclick="showTab('data')" class="tab-btn active px-6 py-3 bg-white rounded-lg font-semibold shadow-md hover:shadow-lg transition">
+                    📊 Data Collection
+                </button>
+                <button onclick="showTab('preprocess')" class="tab-btn px-6 py-3 bg-white rounded-lg font-semibold shadow-md hover:shadow-lg transition">
+                    🧹 Preprocessing
+                </button>
+                <button onclick="showTab('features')" class="tab-btn px-6 py-3 bg-white rounded-lg font-semibold shadow-md hover:shadow-lg transition">
+                    🔢 Features
+                </button>
+                <button onclick="showTab('models')" class="tab-btn px-6 py-3 bg-white rounded-lg font-semibold shadow-md hover:shadow-lg transition">
+                    🤖 Models
+                </button>
+            </div>
+
+            <div class="bg-white rounded-2xl shadow-xl p-8">
+                <div id="data-tab" class="tab-content">
+                    <h2 class="text-2xl font-bold text-gray-900 mb-6">📊 Data Collection & Preparation</h2>
+                    
+                    <div class="grid md:grid-cols-2 gap-6 mb-8">
+                        <div class="bg-gradient-to-br from-green-50 to-green-100 p-6 rounded-xl">
+                            <h3 class="font-bold text-gray-900 mb-3">✅ Ham Emails</h3>
+                            <div class="text-3xl font-bold text-green-600 mb-2">141,755</div>
+                            <div class="text-sm text-gray-600">51.3% of dataset</div>
+                            <div class="mt-4 text-sm text-gray-700">
+                                Legitimate emails from Enron corpus and personal communications
+                            </div>
+                        </div>
+
+                        <div class="bg-gradient-to-br from-orange-50 to-orange-100 p-6 rounded-xl">
+                            <h3 class="font-bold text-gray-900 mb-3">⚠️ Spam Emails</h3>
+                            <div class="text-3xl font-bold text-orange-600 mb-2">91,692</div>
+                            <div class="text-sm text-gray-600">33.2% of dataset</div>
+                            <div class="mt-4 text-sm text-gray-700">
+                                Unsolicited commercial emails and promotional content
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-gradient-to-br from-red-50 to-red-100 p-6 rounded-xl mb-6">
+                        <h3 class="font-bold text-gray-900 mb-3">❌ Phishing Emails</h3>
+                        <div class="text-3xl font-bold text-red-600 mb-2">42,891</div>
+                        <div class="text-sm text-gray-600">15.5% of dataset</div>
+                        <div class="mt-4 text-sm text-gray-700">
+                            Malicious emails designed to steal credentials and personal information
+                        </div>
+                    </div>
+
+                    <div class="bg-gray-100 p-6 rounded-xl">
+                        <h3 class="font-bold text-gray-900 mb-4">Dataset Sources</h3>
+                        <ul class="space-y-2 text-gray-700">
+                            <li class="flex items-start">
+                                <span class="text-indigo-600 mr-2">•</span>
+                                <span><strong>Spam Dataset:</strong> 193,852 emails from Kaggle</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-indigo-600 mr-2">•</span>
+                                <span><strong>Phishing Dataset:</strong> 82,486 emails from UCI ML Repository</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-indigo-600 mr-2">•</span>
+                                <span><strong>Total:</strong> 276,338 emails after merging and shuffling</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-indigo-600 mr-2">•</span>
+                                <span><strong>Split:</strong> 80% training (221,070) / 20% testing (55,268)</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div id="preprocess-tab" class="tab-content hidden">
+                    <h2 class="text-2xl font-bold text-gray-900 mb-6">🧹 Text Preprocessing</h2>
+                    
+                    <p class="text-gray-600 mb-6">
+                        Raw emails contain noise that can confuse ML models. We apply 8 cleaning operations:
+                    </p>
+
+                    <div class="space-y-4 mb-8">
+                        <div class="flex items-start bg-indigo-50 p-4 rounded-lg">
+                            <span class="text-2xl mr-4">1️⃣</span>
+                            <div>
+                                <h3 class="font-bold text-gray-900">Convert to Lowercase</h3>
+                                <p class="text-sm text-gray-600">Normalize text: "HELLO" → "hello"</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start bg-purple-50 p-4 rounded-lg">
+                            <span class="text-2xl mr-4">2️⃣</span>
+                            <div>
+                                <h3 class="font-bold text-gray-900">Remove URLs</h3>
+                                <p class="text-sm text-gray-600">Strip links: "Visit http://scam.com" → "Visit"</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start bg-pink-50 p-4 rounded-lg">
+                            <span class="text-2xl mr-4">3️⃣</span>
+                            <div>
+                                <h3 class="font-bold text-gray-900">Remove Email Addresses</h3>
+                                <p class="text-sm text-gray-600">Strip emails: "Contact user@domain.com" → "Contact"</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start bg-orange-50 p-4 rounded-lg">
+                            <span class="text-2xl mr-4">4️⃣</span>
+                            <div>
+                                <h3 class="font-bold text-gray-900">Remove HTML Tags</h3>
+                                <p class="text-sm text-gray-600">Clean markup: "&lt;b&gt;Bold&lt;/b&gt;" → "Bold"</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start bg-green-50 p-4 rounded-lg">
+                            <span class="text-2xl mr-4">5️⃣</span>
+                            <div>
+                                <h3 class="font-bold text-gray-900">Remove Numbers</h3>
+                                <p class="text-sm text-gray-600">Strip digits: "Win $1000" → "Win $"</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start bg-blue-50 p-4 rounded-lg">
+                            <span class="text-2xl mr-4">6️⃣</span>
+                            <div>
+                                <h3 class="font-bold text-gray-900">Remove Punctuation</h3>
+                                <p class="text-sm text-gray-600">Clean symbols: "Hello!!!" → "Hello"</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start bg-yellow-50 p-4 rounded-lg">
+                            <span class="text-2xl mr-4">7️⃣</span>
+                            <div>
+                                <h3 class="font-bold text-gray-900">Remove Short Words</h3>
+                                <p class="text-sm text-gray-600">Filter 1-2 char words: "a is to" → ""</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start bg-red-50 p-4 rounded-lg">
+                            <span class="text-2xl mr-4">8️⃣</span>
+                            <div>
+                                <h3 class="font-bold text-gray-900">Normalize Whitespace</h3>
+                                <p class="text-sm text-gray-600">Clean spaces: "hello    world" → "hello world"</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-gray-900 text-green-400 p-6 rounded-xl font-mono text-sm overflow-x-auto">
+                        <div class="mb-2 text-gray-400"># Python preprocessing function</div>
+                        <div><span class="text-blue-400">def</span> <span class="text-yellow-300">preprocess_text</span>(text):</div>
+                        <div class="ml-4">text = text.lower()</div>
+                        <div class="ml-4">text = remove_urls(text)</div>
+                        <div class="ml-4">text = remove_emails(text)</div>
+                        <div class="ml-4">text = remove_html(text)</div>
+                        <div class="ml-4">text = remove_numbers(text)</div>
+                        <div class="ml-4">text = remove_punctuation(text)</div>
+                        <div class="ml-4"><span class="text-blue-400">return</span> text.strip()</div>
+                    </div>
+                </div>
+
+                <div id="features-tab" class="tab-content hidden">
+                    <h2 class="text-2xl font-bold text-gray-900 mb-6">🔢 Feature Extraction</h2>
+                    
+                    <div class="bg-gradient-to-br from-indigo-50 to-purple-50 p-6 rounded-xl mb-8">
+                        <h3 class="text-xl font-bold text-gray-900 mb-4">TF-IDF Vectorization</h3>
+                        <p class="text-gray-700 mb-4">
+                            Converts text into numerical features using Term Frequency-Inverse Document Frequency
+                        </p>
+                        
+                        <div class="grid md:grid-cols-2 gap-4">
+                            <div class="bg-white p-4 rounded-lg">
+                                <div class="text-sm text-gray-600 mb-1">Max Features</div>
+                                <div class="text-2xl font-bold text-indigo-600">5,000</div>
+                            </div>
+                            <div class="bg-white p-4 rounded-lg">
+                                <div class="text-sm text-gray-600 mb-1">Ngram Range</div>
+                                <div class="text-2xl font-bold text-purple-600">(1, 2)</div>
+                            </div>
+                            <div class="bg-white p-4 rounded-lg">
+                                <div class="text-sm text-gray-600 mb-1">Min Doc Frequency</div>
+                                <div class="text-2xl font-bold text-pink-600">2</div>
+                            </div>
+                            <div class="bg-white p-4 rounded-lg">
+                                <div class="text-sm text-gray-600 mb-1">Sparsity</div>
+                                <div class="text-2xl font-bold text-orange-600">98.36%</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <h3 class="text-xl font-bold text-gray-900 mb-4">Top Keywords by Category</h3>
+                    
+                    <div class="grid md:grid-cols-3 gap-6">
+                        <div class="bg-green-50 p-6 rounded-xl">
+                            <h4 class="font-bold text-green-800 mb-3">✅ Ham</h4>
+                            <ul class="space-y-2 text-sm text-gray-700">
+                                <li>• wrote</li>
+                                <li>• enron</li>
+                                <li>• thanks</li>
+                                <li>• subject</li>
+                                <li>• message</li>
+                            </ul>
+                        </div>
+
+                        <div class="bg-orange-50 p-6 rounded-xl">
+                            <h4 class="font-bold text-orange-800 mb-3">⚠️ Spam</h4>
+                            <ul class="space-y-2 text-sm text-gray-700">
+                                <li>• your</li>
+                                <li>• http</li>
+                                <li>• you</li>
+                                <li>• our</li>
+                                <li>• now</li>
+                            </ul>
+                        </div>
+
+                        <div class="bg-red-50 p-6 rounded-xl">
+                            <h4 class="font-bold text-red-800 mb-3">❌ Phishing</h4>
+                            <ul class="space-y-2 text-sm text-gray-700">
+                                <li>• account</li>
+                                <li>• verify</li>
+                                <li>• urgent</li>
+                                <li>• bank</li>
+                                <li>• suspended</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="models-tab" class="tab-content hidden">
+                    <h2 class="text-2xl font-bold text-gray-900 mb-6">🤖 Machine Learning Models</h2>
+                    
+                    <div class="bg-gradient-to-br from-indigo-50 to-indigo-100 p-6 rounded-xl mb-6 border-2 border-indigo-300">
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="flex items-center space-x-3">
+                                <span class="text-3xl">⭐</span>
+                                <div>
+                                    <h3 class="text-xl font-bold text-gray-900">Logistic Regression</h3>
+                                    <p class="text-sm text-gray-600">Recommended Model</p>
+                                </div>
+                            </div>
+                            <div class="text-right">
+                                <div class="text-3xl font-bold text-indigo-600">90.91%</div>
+                                <div class="text-sm text-gray-600">Accuracy</div>
+                            </div>
+                        </div>
+                        <div class="grid grid-cols-3 gap-4 text-sm">
+                            <div class="text-center">
+                                <div class="font-bold text-gray-900">Training Time</div>
+                                <div class="text-indigo-600">23 seconds</div>
+                            </div>
+                            <div class="text-center">
+                                <div class="font-bold text-gray-900">Parameters</div>
+                                <div class="text-indigo-600">max_iter=1000</div>
+                            </div>
+                            <div class="text-center">
+                                <div class="font-bold text-gray-900">Type</div>
+                                <div class="text-indigo-600">Multi-output</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="space-y-4">
+                        <div class="bg-gray-50 p-6 rounded-xl">
+                            <h4 class="font-bold text-gray-900 mb-2">📊 Multi-label Classification</h4>
+                            <p class="text-sm text-gray-600 mb-4">
+                                Each email is classified into 3 categories simultaneously: Ham, Spam, and Phishing
+                            </p>
+                            <div class="flex items-center space-x-2 text-sm">
+                                <span class="px-3 py-1 bg-green-100 text-green-800 rounded-full font-semibold">Ham</span>
+                                <span class="px-3 py-1 bg-orange-100 text-orange-800 rounded-full font-semibold">Spam</span>
+                                <span class="px-3 py-1 bg-red-100 text-red-800 rounded-full font-semibold">Phishing</span>
+                            </div>
+                        </div>
+
+                        <div class="bg-gray-50 p-6 rounded-xl">
+                            <h4 class="font-bold text-gray-900 mb-2">🎯 Training Strategy</h4>
+                            <ul class="space-y-2 text-sm text-gray-700">
+                                <li>• <strong>Train/Test Split:</strong> 80% / 20%</li>
+                                <li>• <strong>Training Samples:</strong> 221,070 emails</li>
+                                <li>• <strong>Test Samples:</strong> 55,268 emails</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="py-16 bg-white">
+    <div class="container mx-auto px-6">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-3xl font-bold text-gray-900 mb-12">💻 Technology Stack</h2>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-gradient-to-br from-blue-50 to-blue-100 p-6 rounded-2xl hover:shadow-xl transition">
+                    <div class="text-4xl mb-4">🐍</div>
+                    <h3 class="font-bold text-gray-900 mb-2">Python 3.13</h3>
+                    <p class="text-sm text-gray-600">Core programming language</p>
+                </div>
+
+                <div class="bg-gradient-to-br from-green-50 to-green-100 p-6 rounded-2xl hover:shadow-xl transition">
+                    <div class="text-4xl mb-4">🧠</div>
+                    <h3 class="font-bold text-gray-900 mb-2">Scikit-learn</h3>
+                    <p class="text-sm text-gray-600">ML algorithms & preprocessing</p>
+                </div>
+
+                <div class="bg-gradient-to-br from-purple-50 to-purple-100 p-6 rounded-2xl hover:shadow-xl transition">
+                    <div class="text-4xl mb-4">📊</div>
+                    <h3 class="font-bold text-gray-900 mb-2">Pandas & NumPy</h3>
+                    <p class="text-sm text-gray-600">Data manipulation</p>
+                </div>
+
+                <div class="bg-gradient-to-br from-orange-50 to-orange-100 p-6 rounded-2xl hover:shadow-xl transition">
+                    <div class="text-4xl mb-4">🌐</div>
+                    <h3 class="font-bold text-gray-900 mb-2">Flask</h3>
+                    <p class="text-sm text-gray-600">Web framework</p>
+                </div>
+
+                <div class="bg-gradient-to-br from-pink-50 to-pink-100 p-6 rounded-2xl hover:shadow-xl transition">
+                    <div class="text-4xl mb-4">🎨</div>
+                    <h3 class="font-bold text-gray-900 mb-2">Tailwind CSS</h3>
+                    <p class="text-sm text-gray-600">UI styling</p>
+                </div>
+
+                <div class="bg-gradient-to-br from-indigo-50 to-indigo-100 p-6 rounded-2xl hover:shadow-xl transition">
+                    <div class="text-4xl mb-4">📈</div>
+                    <h3 class="font-bold text-gray-900 mb-2">Chart.js</h3>
+                    <p class="text-sm text-gray-600">Interactive charts</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="py-16 bg-gradient-to-br from-indigo-600 to-purple-600 text-white">
+    <div class="container mx-auto px-6 text-center">
+        <h2 class="text-3xl font-bold mb-4">Ready to Test It?</h2>
+        <p class="text-lg mb-8 opacity-90">Try our detection system with your own emails</p>
+        <a href="/" class="inline-block px-8 py-4 bg-white text-indigo-600 font-bold rounded-xl hover:shadow-2xl transition transform hover:scale-105">
+            🔍 Start Detection
+        </a>
+    </div>
+</section>
+{% endblock %}
+
+{% block scripts %}
+<script>
+function showTab(tabName) {
+    document.querySelectorAll('.tab-content').forEach(tab => {
+        tab.classList.add('hidden');
+    });
+    
+    document.querySelectorAll('.tab-btn').forEach(btn => {
+        btn.classList.remove('active', 'bg-indigo-600', 'text-white');
+        btn.classList.add('bg-white', 'text-gray-700');
+    });
+    
+    document.getElementById(tabName + '-tab').classList.remove('hidden');
+    
+    event.target.classList.add('active', 'bg-indigo-600', 'text-white');
+    event.target.classList.remove('bg-white', 'text-gray-700');
+}
+
+document.addEventListener('DOMContentLoaded', function() {
+    const firstBtn = document.querySelector('.tab-btn');
+    if (firstBtn) {
+        firstBtn.classList.add('bg-indigo-600', 'text-white');
+        firstBtn.classList.remove('bg-white', 'text-gray-700');
+    }
+});
+</script>
+{% endblock %}

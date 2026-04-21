@@ -1,0 +1,656 @@
+{% extends "base.html" %}
+
+{% block title %}Performance Metrics - Email Security AI{% endblock %}
+
+{% block content %}
+<section class="bg-gradient-to-br from-indigo-50 via-white to-purple-50 py-20">
+    <div class="container mx-auto px-6">
+        <div class="text-center max-w-3xl mx-auto">
+            <div class="inline-block px-4 py-2 bg-green-100 rounded-full mb-6">
+                <span class="text-green-600 font-semibold text-sm">📈 Model Evaluation</span>
+            </div>
+            <h1 class="text-4xl md:text-5xl font-extrabold text-gray-900 mb-6">
+                Performance Metrics
+            </h1>
+            <p class="text-xl text-gray-600">
+                Comprehensive model evaluation and comparison
+            </p>
+        </div>
+    </div>
+</section>
+
+<section class="py-12 bg-white">
+    <div class="container mx-auto px-6">
+        <div class="grid md:grid-cols-4 gap-6 max-w-5xl mx-auto">
+            <div class="bg-gradient-to-br from-indigo-50 to-indigo-100 p-6 rounded-2xl text-center hover:shadow-xl transition">
+                <div class="text-3xl font-bold text-indigo-600 mb-2">90.91%</div>
+                <div class="text-sm text-gray-600">Best Accuracy</div>
+                <div class="text-xs text-gray-500 mt-1">Logistic Regression</div>
+            </div>
+            <div class="bg-gradient-to-br from-green-50 to-green-100 p-6 rounded-2xl text-center hover:shadow-xl transition">
+                <div class="text-3xl font-bold text-green-600 mb-2">92.30%</div>
+                <div class="text-sm text-gray-600">Best Precision</div>
+                <div class="text-xs text-gray-500 mt-1">Logistic Regression</div>
+            </div>
+            <div class="bg-gradient-to-br from-orange-50 to-orange-100 p-6 rounded-2xl text-center hover:shadow-xl transition">
+                <div class="text-3xl font-bold text-orange-600 mb-2">4</div>
+                <div class="text-sm text-gray-600">Models Tested</div>
+                <div class="text-xs text-gray-500 mt-1">ML Algorithms</div>
+            </div>
+            <div class="bg-gradient-to-br from-purple-50 to-purple-100 p-6 rounded-2xl text-center hover:shadow-xl transition">
+                <div class="text-3xl font-bold text-purple-600 mb-2">276K+</div>
+                <div class="text-sm text-gray-600">Emails Analyzed</div>
+                <div class="text-xs text-gray-500 mt-1">Training Dataset</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="py-16 bg-gray-50">
+    <div class="container mx-auto px-6">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Model Comparison</h2>
+                <p class="text-gray-600">Performance metrics across all tested algorithms</p>
+            </div>
+
+            <div class="bg-white rounded-2xl shadow-xl overflow-hidden mb-12">
+                <div class="overflow-x-auto">
+                    <table class="w-full" id="comparisonTable">
+                        <thead class="bg-gradient-to-r from-indigo-600 to-purple-600 text-white">
+                            <tr>
+                                <th class="px-6 py-4 text-left font-bold cursor-pointer hover:bg-indigo-700 transition" onclick="sortTable(0)">
+                                    Model ↕
+                                </th>
+                                <th class="px-6 py-4 text-center font-bold cursor-pointer hover:bg-indigo-700 transition" onclick="sortTable(1)">
+                                    Accuracy ↕
+                                </th>
+                                <th class="px-6 py-4 text-center font-bold cursor-pointer hover:bg-indigo-700 transition" onclick="sortTable(2)">
+                                    Precision ↕
+                                </th>
+                                <th class="px-6 py-4 text-center font-bold cursor-pointer hover:bg-indigo-700 transition" onclick="sortTable(3)">
+                                    Recall ↕
+                                </th>
+                                <th class="px-6 py-4 text-center font-bold cursor-pointer hover:bg-indigo-700 transition" onclick="sortTable(4)">
+                                    F1-Score ↕
+                                </th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-gray-200">
+                            <tr class="hover:bg-indigo-50 transition">
+                                <td class="px-6 py-4">
+                                    <div class="flex items-center space-x-2">
+                                        <span class="text-2xl">⭐</span>
+                                        <div>
+                                            <div class="font-bold text-gray-900">Logistic Regression</div>
+                                            <div class="text-xs text-green-600 font-semibold">Recommended</div>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td class="px-6 py-4 text-center">
+                                    <span class="inline-block px-3 py-1 bg-green-100 text-green-800 font-bold rounded-full">90.91%</span>
+                                </td>
+                                <td class="px-6 py-4 text-center font-semibold text-gray-900">92.30%</td>
+                                <td class="px-6 py-4 text-center font-semibold text-gray-900">90.70%</td>
+                                <td class="px-6 py-4 text-center font-semibold text-gray-900">91.50%</td>
+                            </tr>
+                            <tr class="hover:bg-indigo-50 transition">
+                                <td class="px-6 py-4">
+                                    <div class="font-bold text-gray-900">XGBoost</div>
+                                </td>
+                                <td class="px-6 py-4 text-center">
+                                    <span class="inline-block px-3 py-1 bg-blue-100 text-blue-800 font-bold rounded-full">87.17%</span>
+                                </td>
+                                <td class="px-6 py-4 text-center font-semibold text-gray-900">91.90%</td>
+                                <td class="px-6 py-4 text-center font-semibold text-gray-900">85.70%</td>
+                                <td class="px-6 py-4 text-center font-semibold text-gray-900">88.50%</td>
+                            </tr>
+                            <tr class="hover:bg-indigo-50 transition">
+                                <td class="px-6 py-4">
+                                    <div class="font-bold text-gray-900">Naive Bayes</div>
+                                </td>
+                                <td class="px-6 py-4 text-center">
+                                    <span class="inline-block px-3 py-1 bg-yellow-100 text-yellow-800 font-bold rounded-full">83.38%</span>
+                                </td>
+                                <td class="px-6 py-4 text-center font-semibold text-gray-900">86.80%</td>
+                                <td class="px-6 py-4 text-center font-semibold text-gray-900">83.60%</td>
+                                <td class="px-6 py-4 text-center font-semibold text-gray-900">85.00%</td>
+                            </tr>
+                            <tr class="hover:bg-indigo-50 transition">
+                                <td class="px-6 py-4">
+                                    <div class="font-bold text-gray-900">Random Forest</div>
+                                </td>
+                                <td class="px-6 py-4 text-center">
+                                    <span class="inline-block px-3 py-1 bg-orange-100 text-orange-800 font-bold rounded-full">81.60%</span>
+                                </td>
+                                <td class="px-6 py-4 text-center font-semibold text-gray-900">95.50%</td>
+                                <td class="px-6 py-4 text-center font-semibold text-gray-900">77.00%</td>
+                                <td class="px-6 py-4 text-center font-semibold text-gray-900">84.90%</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-2xl shadow-xl p-8">
+                <h3 class="text-xl font-bold text-gray-900 mb-6 text-center">Model Accuracy Comparison</h3>
+                <canvas id="accuracyChart" style="max-height: 400px;"></canvas>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="py-16 bg-white">
+    <div class="container mx-auto px-6">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Confusion Matrices</h2>
+                <p class="text-gray-600">Logistic Regression classification results for each category</p>
+            </div>
+
+            <div class="bg-white rounded-2xl shadow-xl p-8">
+                <img src="{{ url_for('static', filename='lg_confusion_matrix.png') }}" 
+                     alt="Confusion Matrices" 
+                     class="w-full rounded-xl shadow-lg">
+                
+                <div class="mt-6 grid md:grid-cols-3 gap-4 text-sm">
+                    <div class="bg-green-50 p-4 rounded-lg text-center">
+                        <div class="font-bold text-green-800 mb-2">✅ Ham Detection</div>
+                        <div class="text-gray-600">High precision for legitimate emails</div>
+                    </div>
+                    <div class="bg-orange-50 p-4 rounded-lg text-center">
+                        <div class="font-bold text-orange-800 mb-2">⚠️ Spam Detection</div>
+                        <div class="text-gray-600">Effective unwanted email filtering</div>
+                    </div>
+                    <div class="bg-red-50 p-4 rounded-lg text-center">
+                        <div class="font-bold text-red-800 mb-2">❌ Phishing Detection</div>
+                        <div class="text-gray-600">Strong malicious email identification</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="py-16 bg-gray-50">
+    <div class="container mx-auto px-6">
+        <div class="max-w-5xl mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Dataset Statistics</h2>
+                <p class="text-gray-600">Training and test data distribution</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-white rounded-2xl shadow-xl p-8">
+                    <h3 class="text-xl font-bold text-gray-900 mb-6 text-center">Label Distribution</h3>
+                    <div class="max-w-sm mx-auto">
+                        <canvas id="distributionChart"></canvas>
+                    </div>
+                </div>
+
+                <div class="space-y-4">
+                    <div class="bg-white rounded-2xl shadow-xl p-6">
+                        <h3 class="font-bold text-gray-900 mb-4">📊 Overall Statistics</h3>
+                        <div class="space-y-3">
+                            <div class="flex justify-between items-center">
+                                <span class="text-gray-600">Total Emails:</span>
+                                <span class="font-bold text-gray-900">276,338</span>
+                            </div>
+                            <div class="flex justify-between items-center">
+                                <span class="text-gray-600">Training Set:</span>
+                                <span class="font-bold text-gray-900">221,070 (80%)</span>
+                            </div>
+                            <div class="flex justify-between items-center">
+                                <span class="text-gray-600">Test Set:</span>
+                                <span class="font-bold text-gray-900">55,268 (20%)</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-gradient-to-br from-green-50 to-green-100 rounded-2xl shadow-xl p-6">
+                        <div class="flex items-center justify-between">
+                            <div>
+                                <div class="text-sm text-gray-600 mb-1">✅ Ham Emails</div>
+                                <div class="text-2xl font-bold text-green-700">141,755</div>
+                            </div>
+                            <div class="text-4xl">51.3%</div>
+                        </div>
+                    </div>
+
+                    <div class="bg-gradient-to-br from-orange-50 to-orange-100 rounded-2xl shadow-xl p-6">
+                        <div class="flex items-center justify-between">
+                            <div>
+                                <div class="text-sm text-gray-600 mb-1">⚠️ Spam Emails</div>
+                                <div class="text-2xl font-bold text-orange-700">91,692</div>
+                            </div>
+                            <div class="text-4xl">33.2%</div>
+                        </div>
+                    </div>
+
+                    <div class="bg-gradient-to-br from-red-50 to-red-100 rounded-2xl shadow-xl p-6">
+                        <div class="flex items-center justify-between">
+                            <div>
+                                <div class="text-sm text-gray-600 mb-1">❌ Phishing Emails</div>
+                                <div class="text-2xl font-bold text-red-700">42,891</div>
+                            </div>
+                            <div class="text-4xl">15.5%</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="py-16 bg-white">
+    <div class="container mx-auto px-6">
+        <div class="max-w-5xl mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Per-Class Performance</h2>
+                <p class="text-gray-600">Detailed metrics for Logistic Regression model</p>
+            </div>
+
+            <div class="space-y-6">
+                <div class="bg-gradient-to-br from-green-50 to-white rounded-2xl shadow-xl p-8 border-2 border-green-200">
+                    <div class="flex items-center justify-between mb-6">
+                        <div class="flex items-center space-x-3">
+                            <span class="text-4xl">✅</span>
+                            <div>
+                                <h3 class="text-2xl font-bold text-gray-900">HAM (Legitimate)</h3>
+                                <p class="text-sm text-gray-600">Safe emails detection</p>
+                            </div>
+                        </div>
+                        <div class="text-right">
+                            <div class="text-3xl font-bold text-green-600">99.12%</div>
+                            <div class="text-sm text-gray-600">F1-Score</div>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-3 gap-4">
+                        <div>
+                            <div class="text-sm text-gray-600 mb-2">Precision</div>
+                            <div class="w-full bg-gray-200 rounded-full h-3">
+                                <div class="bg-green-500 h-3 rounded-full" style="width: 99.11%"></div>
+                            </div>
+                            <div class="text-right text-sm font-bold text-gray-900 mt-1">99.11%</div>
+                        </div>
+                        <div>
+                            <div class="text-sm text-gray-600 mb-2">Recall</div>
+                            <div class="w-full bg-gray-200 rounded-full h-3">
+                                <div class="bg-green-500 h-3 rounded-full" style="width: 99.12%"></div>
+                            </div>
+                            <div class="text-right text-sm font-bold text-gray-900 mt-1">99.12%</div>
+                        </div>
+                        <div>
+                            <div class="text-sm text-gray-600 mb-2">Support</div>
+                            <div class="text-lg font-bold text-gray-900">28,440</div>
+                            <div class="text-xs text-gray-500">test samples</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-gradient-to-br from-orange-50 to-white rounded-2xl shadow-xl p-8 border-2 border-orange-200">
+                    <div class="flex items-center justify-between mb-6">
+                        <div class="flex items-center space-x-3">
+                            <span class="text-4xl">⚠️</span>
+                            <div>
+                                <h3 class="text-2xl font-bold text-gray-900">SPAM (Unwanted)</h3>
+                                <p class="text-sm text-gray-600">Commercial emails detection</p>
+                            </div>
+                        </div>
+                        <div class="text-right">
+                            <div class="text-3xl font-bold text-orange-600">91.64%</div>
+                            <div class="text-sm text-gray-600">F1-Score</div>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-3 gap-4">
+                        <div>
+                            <div class="text-sm text-gray-600 mb-2">Precision</div>
+                            <div class="w-full bg-gray-200 rounded-full h-3">
+                                <div class="bg-orange-500 h-3 rounded-full" style="width: 98.57%"></div>
+                            </div>
+                            <div class="text-right text-sm font-bold text-gray-900 mt-1">98.57%</div>
+                        </div>
+                        <div>
+                            <div class="text-sm text-gray-600 mb-2">Recall</div>
+                            <div class="w-full bg-gray-200 rounded-full h-3">
+                                <div class="bg-orange-500 h-3 rounded-full" style="width: 85.63%"></div>
+                            </div>
+                            <div class="text-right text-sm font-bold text-gray-900 mt-1">85.63%</div>
+                        </div>
+                        <div>
+                            <div class="text-sm text-gray-600 mb-2">Support</div>
+                            <div class="text-lg font-bold text-gray-900">18,313</div>
+                            <div class="text-xs text-gray-500">test samples</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-gradient-to-br from-red-50 to-white rounded-2xl shadow-xl p-8 border-2 border-red-200">
+                    <div class="flex items-center justify-between mb-6">
+                        <div class="flex items-center space-x-3">
+                            <span class="text-4xl">❌</span>
+                            <div>
+                                <h3 class="text-2xl font-bold text-gray-900">PHISHING (Malicious)</h3>
+                                <p class="text-sm text-gray-600">Threat emails detection</p>
+                            </div>
+                        </div>
+                        <div class="text-right">
+                            <div class="text-3xl font-bold text-red-600">83.09%</div>
+                            <div class="text-sm text-gray-600">F1-Score</div>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-3 gap-4">
+                        <div>
+                            <div class="text-sm text-gray-600 mb-2">Precision</div>
+                            <div class="w-full bg-gray-200 rounded-full h-3">
+                                <div class="bg-red-500 h-3 rounded-full" style="width: 79.22%"></div>
+                            </div>
+                            <div class="text-right text-sm font-bold text-gray-900 mt-1">79.22%</div>
+                        </div>
+                        <div>
+                            <div class="text-sm text-gray-600 mb-2">Recall</div>
+                            <div class="w-full bg-gray-200 rounded-full h-3">
+                                <div class="bg-red-500 h-3 rounded-full" style="width: 87.35%"></div>
+                            </div>
+                            <div class="text-right text-sm font-bold text-gray-900 mt-1">87.35%</div>
+                        </div>
+                        <div>
+                            <div class="text-sm text-gray-600 mb-2">Support</div>
+                            <div class="text-lg font-bold text-gray-900">8,515</div>
+                            <div class="text-xs text-gray-500">test samples</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="py-16 bg-gray-50">
+    <div class="container mx-auto px-6">
+        <div class="max-w-5xl mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Sample Predictions</h2>
+                <p class="text-gray-600">Real test examples with model predictions</p>
+            </div>
+
+            <div class="space-y-4">
+                <div class="bg-white rounded-xl shadow-md p-6 border-l-4 border-green-500">
+                    <div class="flex items-start justify-between mb-3">
+                        <div class="flex-1">
+                            <div class="text-sm text-gray-600 mb-2">Email Preview:</div>
+                            <div class="text-gray-800 italic">"Hi John, let's meet tomorrow at 3pm to discuss the project..."</div>
+                        </div>
+                        <span class="ml-4 px-3 py-1 bg-green-100 text-green-800 rounded-full text-sm font-semibold">✓ Correct</span>
+                    </div>
+                    <div class="flex items-center justify-between text-sm">
+                        <div>
+                            <span class="text-gray-600">True:</span>
+                            <span class="font-bold text-green-700">✅ Ham</span>
+                        </div>
+                        <div>
+                            <span class="text-gray-600">Predicted:</span>
+                            <span class="font-bold text-green-700">✅ Ham (89.79%)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl shadow-md p-6 border-l-4 border-orange-500">
+                    <div class="flex items-start justify-between mb-3">
+                        <div class="flex-1">
+                            <div class="text-sm text-gray-600 mb-2">Email Preview:</div>
+                            <div class="text-gray-800 italic">"CONGRATULATIONS! You won $1,000,000! Click here NOW..."</div>
+                        </div>
+                        <span class="ml-4 px-3 py-1 bg-green-100 text-green-800 rounded-full text-sm font-semibold">✓ Correct</span>
+                    </div>
+                    <div class="flex items-center justify-between text-sm">
+                        <div>
+                            <span class="text-gray-600">True:</span>
+                            <span class="font-bold text-orange-700">⚠️ Spam</span>
+                        </div>
+                        <div>
+                            <span class="text-gray-600">Predicted:</span>
+                            <span class="font-bold text-orange-700">⚠️ Spam (97.59%)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl shadow-md p-6 border-l-4 border-red-500">
+                    <div class="flex items-start justify-between mb-3">
+                        <div class="flex-1">
+                            <div class="text-sm text-gray-600 mb-2">Email Preview:</div>
+                            <div class="text-gray-800 italic">"Your account has been suspended. Verify immediately..."</div>
+                        </div>
+                        <span class="ml-4 px-3 py-1 bg-yellow-100 text-yellow-800 rounded-full text-sm font-semibold">⚠ Partial</span>
+                    </div>
+                    <div class="flex items-center justify-between text-sm">
+                        <div>
+                            <span class="text-gray-600">True:</span>
+                            <span class="font-bold text-red-700">❌ Phishing</span>
+                        </div>
+                        <div>
+                            <span class="text-gray-600">Predicted:</span>
+                            <span class="font-bold text-orange-700">⚠️ Spam (86.62%)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl shadow-md p-6 border-l-4 border-green-500">
+                    <div class="flex items-start justify-between mb-3">
+                        <div class="flex-1">
+                            <div class="text-sm text-gray-600 mb-2">Email Preview:</div>
+                            <div class="text-gray-800 italic">"Michelle, attached is the Excel worksheet with gas flows data..."</div>
+                        </div>
+                        <span class="ml-4 px-3 py-1 bg-green-100 text-green-800 rounded-full text-sm font-semibold">✓ Correct</span>
+                    </div>
+                    <div class="flex items-center justify-between text-sm">
+                        <div>
+                            <span class="text-gray-600">True:</span>
+                            <span class="font-bold text-green-700">✅ Ham</span>
+                        </div>
+                        <div>
+                            <span class="text-gray-600">Predicted:</span>
+                            <span class="font-bold text-green-700">✅ Ham (92.15%)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl shadow-md p-6 border-l-4 border-orange-500">
+                    <div class="flex items-start justify-between mb-3">
+                        <div class="flex-1">
+                            <div class="text-sm text-gray-600 mb-2">Email Preview:</div>
+                            <div class="text-gray-800 italic">"OEM software at lowest prices! Buy directly from manufacturer..."</div>
+                        </div>
+                        <span class="ml-4 px-3 py-1 bg-green-100 text-green-800 rounded-full text-sm font-semibold">✓ Correct</span>
+                    </div>
+                    <div class="flex items-center justify-between text-sm">
+                        <div>
+                            <span class="text-gray-600">True:</span>
+                            <span class="font-bold text-orange-700">⚠️ Spam</span>
+                        </div>
+                        <div>
+                            <span class="text-gray-600">Predicted:</span>
+                            <span class="font-bold text-orange-700">⚠️ Spam (94.33%)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="py-16 bg-white">
+    <div class="container mx-auto px-6">
+        <div class="max-w-4xl mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Key Insights</h2>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-6">
+                <div class="bg-gradient-to-br from-green-50 to-green-100 p-6 rounded-2xl">
+                    <div class="text-3xl mb-3">✅</div>
+                    <h3 class="font-bold text-gray-900 mb-2">Strengths</h3>
+                    <ul class="space-y-2 text-sm text-gray-700">
+                        <li>• Excellent Ham detection (99.12% F1)</li>
+                        <li>• High overall accuracy (90.91%)</li>
+                        <li>• Low false positive rate</li>
+                        <li>• Fast inference (&lt;1 second)</li>
+                    </ul>
+                </div>
+
+                <div class="bg-gradient-to-br from-orange-50 to-orange-100 p-6 rounded-2xl">
+                    <div class="text-3xl mb-3">📊</div>
+                    <h3 class="font-bold text-gray-900 mb-2">Observations</h3>
+                    <ul class="space-y-2 text-sm text-gray-700">
+                        <li>• Spam recall could be improved (85.63%)</li>
+                        <li>• Phishing detection is challenging</li>
+                        <li>• Class imbalance affects performance</li>
+                        <li>• Deep learning may help further</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="py-16 bg-gradient-to-br from-indigo-600 to-purple-600 text-white">
+    <div class="container mx-auto px-6 text-center">
+        <h2 class="text-3xl font-bold mb-4">See It In Action</h2>
+        <p class="text-lg mb-8 opacity-90">Test the model with your own emails</p>
+        <a href="/" class="inline-block px-8 py-4 bg-white text-indigo-600 font-bold rounded-xl hover:shadow-2xl transition transform hover:scale-105">
+            🔍 Try Detection
+        </a>
+    </div>
+</section>
+{% endblock %}
+
+{% block scripts %}
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script>
+const accuracyCtx = document.getElementById('accuracyChart');
+new Chart(accuracyCtx, {
+    type: 'bar',
+    data: {
+        labels: ['Logistic Regression', 'XGBoost', 'Naive Bayes', 'Random Forest'],
+        datasets: [{
+            label: 'Accuracy (%)',
+            data: [90.91, 87.17, 83.38, 81.60],
+            backgroundColor: [
+                'rgba(34, 197, 94, 0.8)',
+                'rgba(59, 130, 246, 0.8)',
+                'rgba(251, 191, 36, 0.8)',
+                'rgba(251, 146, 60, 0.8)'
+            ],
+            borderColor: [
+                'rgba(34, 197, 94, 1)',
+                'rgba(59, 130, 246, 1)',
+                'rgba(251, 191, 36, 1)',
+                'rgba(251, 146, 60, 1)'
+            ],
+            borderWidth: 2
+        }]
+    },
+    options: {
+        responsive: true,
+        maintainAspectRatio: true,
+        plugins: {
+            legend: {
+                display: false
+            },
+            tooltip: {
+                callbacks: {
+                    label: function(context) {
+                        return 'Accuracy: ' + context.parsed.y + '%';
+                    }
+                }
+            }
+        },
+        scales: {
+            y: {
+                beginAtZero: true,
+                max: 100,
+                ticks: {
+                    callback: function(value) {
+                        return value + '%';
+                    }
+                }
+            }
+        }
+    }
+});
+
+const distributionCtx = document.getElementById('distributionChart');
+new Chart(distributionCtx, {
+    type: 'doughnut',
+    data: {
+        labels: ['Ham', 'Spam', 'Phishing'],
+        datasets: [{
+            data: [141755, 91692, 42891],
+            backgroundColor: [
+                'rgba(34, 197, 94, 0.8)',
+                'rgba(251, 146, 60, 0.8)',
+                'rgba(239, 68, 68, 0.8)'
+            ],
+            borderColor: [
+                'rgba(34, 197, 94, 1)',
+                'rgba(251, 146, 60, 1)',
+                'rgba(239, 68, 68, 1)'
+            ],
+            borderWidth: 2
+        }]
+    },
+    options: {
+        responsive: true,
+        maintainAspectRatio: true,
+        plugins: {
+            legend: {
+                position: 'bottom',
+                labels: {
+                    padding: 15,
+                    font: {
+                        size: 12,
+                        weight: 'bold'
+                    }
+                }
+            },
+            tooltip: {
+                callbacks: {
+                    label: function(context) {
+                        const total = context.dataset.data.reduce((a, b) => a + b, 0);
+                        const percentage = ((context.parsed / total) * 100).toFixed(1);
+                        return context.label + ': ' + context.parsed.toLocaleString() + ' (' + percentage + '%)';
+                    }
+                }
+            }
+        }
+    }
+});
+
+let sortDirection = {};
+function sortTable(columnIndex) {
+    const table = document.getElementById('comparisonTable');
+    const tbody = table.querySelector('tbody');
+    const rows = Array.from(tbody.querySelectorAll('tr'));
+    
+    sortDirection[columnIndex] = !sortDirection[columnIndex];
+    const ascending = sortDirection[columnIndex];
+    
+    rows.sort((a, b) => {
+        let aValue = a.cells[columnIndex].textContent.trim();
+        let bValue = b.cells[columnIndex].textContent.trim();
+        
+        if (columnIndex > 0) {
+            aValue = parseFloat(aValue.replace('%', ''));
+            bValue = parseFloat(bValue.replace('%', ''));
+        }
+        
+        if (aValue < bValue) return ascending ? -1 : 1;
+        if (aValue > bValue) return ascending ? 1 : -1;
+        return 0;
+    });
+    
+    tbody.innerHTML = '';
+    rows.forEach(row => tbody.appendChild(row));
+}
+</script>
+{% endblock %}
